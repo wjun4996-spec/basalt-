@@ -18,13 +18,13 @@
 
 前往本仓库的 [Releases](https://github.com/wjun4996-spec/basalt-/releases) 页面，下载压缩分卷：
 
-- `Basalt个人优化版-炒饭之皇.zip.001`
-- `Basalt个人优化版-炒饭之皇.zip.002`
+- `Basalt-Personal-Edition-1.0.zip.001`
+- `Basalt-Personal-Edition-1.0.zip.002`
 
 将两个分卷下载到同一目录后，用 7-Zip 打开 `.001` 即可解压；或者在 CMD 中执行：
 
 ```cmd
-copy /b "Basalt个人优化版-炒饭之皇.zip.001"+"Basalt个人优化版-炒饭之皇.zip.002" "Basalt个人优化版-炒饭之皇.zip"
+copy /b "Basalt-Personal-Edition-1.0.zip.001"+"Basalt-Personal-Edition-1.0.zip.002" "Basalt-Personal-Edition-1.0.zip"
 ```
 
 合并出的普通 zip 可用任意解压软件打开。本包不附带大模型，请自行准备 Basalt 模型并放入程序目录的 `model\` 文件夹。
